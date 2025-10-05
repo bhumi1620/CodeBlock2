@@ -1,0 +1,143 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+/* Header */
+.header {
+  background: #9b59b6;
+  padding: 15px;
+  color: white;
+  display: flex;
+  align-items: center;
+}
+
+.menu-btn {
+  font-size: 24px;
+  cursor: pointer;
+  margin-right: 15px;
+}
+
+/* Profile Section */
+.profile-info {
+  text-align: center;
+  padding: 30px 20px;
+  background: #b87be1;
+  color: white;
+  border-radius: 0 0 20px 20px;
+}
+
+.profile-info img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 3px solid white;
+}
+
+.profile-info h3 {
+  margin: 10px 0 5px;
+}
+
+.profile-info p {
+  margin: 0;
+  opacity: 0.9;
+}
+
+.stats {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+  gap: 30px;
+}
+
+.stat-box {
+  text-align: center;
+}
+
+.stat-box span {
+  display: block;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.edit-btn {
+  margin-top: 15px;
+  background: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #9b59b6;
+}
+
+/* Sidebar */
+.sidebar {
+  height: 100%;
+  width: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: #b87be1;
+  overflow-x: hidden;
+  transition: 0.4s;
+  padding-top: 60px;
+  color: white;
+  z-index: 1000;
+}
+
+.sidebar.open {
+  width: 250px;
+}
+
+.sidebar .close-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.sidebar-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.sidebar-img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.sidebar a {
+  padding: 12px 24px;
+  display: block;
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  background: #9b59b6;
+}
+
+/* Portfolio */
+.portfolio {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+  padding: 20px;
+}
+
+.portfolio img {
+  width: 100%;
+  border-radius: 12px;
+  transition: transform 0.3s;
+}
+
+.portfolio img:hover {
+  transform: scale(1.05);
+}

@@ -1,0 +1,77 @@
+/* PuzzleBackground.css */
+.puzzle-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: -1;
+  /* New Theme: A cool, futuristic-tech gradient */
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); 
+}
+
+.puzzle-block {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  opacity: 0.8;
+  animation: floatPuzzle linear infinite alternate;
+  box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2); 
+}
+
+/* --- COLORS --- */
+/* New colors for a tech/neon theme */
+.color-0 { background: #00f6ff; } /* Cyan */
+.color-1 { background: #ff4dff; } /* Magenta */
+.color-2 { background: #39ff14; } /* Electric Green */
+.color-3 { background: #ff007f; } /* Hot Pink */
+.color-4 { background: #fdf5e6; } /* Off-white */
+.color-5 { background: #6a0dad; } /* Dark Purple */
+.color-6 { background: #e6b800; } /* Gold */
+
+/* --- SHAPES (like Tetris pieces) --- */
+/* (Shapes remain the same as the previous version) */
+.shape-0 { 
+  clip-path: polygon(
+    0% 0%, 66% 0%, 66% 33%, 100% 33%, 
+    100% 100%, 33% 100%, 33% 66%, 0% 66%
+  );
+}
+.shape-1 { 
+  clip-path: polygon(
+    0% 33%, 33% 33%, 33% 0%, 66% 0%, 
+    66% 33%, 100% 33%, 100% 66%, 66% 66%, 
+    66% 100%, 33% 100%, 33% 66%, 0% 66%
+  );
+}
+.shape-2 { 
+  clip-path: polygon(
+    0% 0%, 100% 0%, 100% 100%, 0% 100%
+  );
+}
+.shape-3 { 
+  clip-path: polygon(
+    0% 0%, 100% 0%, 100% 33%, 0% 33%
+  );
+}
+.shape-4 { 
+  clip-path: polygon(
+    0% 0%, 66% 0%, 66% 66%, 100% 66%, 
+    100% 100%, 0% 100%
+  );
+}
+.shape-5 {
+    clip-path: polygon(
+        0% 33%, 33% 33%, 33% 66%, 66% 66%, 66% 33%, 100% 33%, 100% 66%, 66% 66%, 66% 100%, 33% 100%, 33% 66%, 0% 66%
+    );
+}
+
+/* --- Animation --- */
+@keyframes floatPuzzle {
+  0%   { transform: translateY(0) translateX(0) rotate(0deg) scale(1); }
+  25%  { transform: translateY(-50px) translateX(40px) rotate(25deg) scale(1.05); }
+  50%  { transform: translateY(60px) translateX(-40px) rotate(-25deg) scale(0.95); }
+  75%  { transform: translateY(-40px) translateX(50px) rotate(20deg) scale(1.03); }
+  100% { transform: translateY(30px) translateX(-30px) rotate(-15deg) scale(1); }
+}
