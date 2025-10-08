@@ -18,7 +18,7 @@ function App() {
             <li><a href="#">Save</a></li>
             <li><a href="#">Tutorials</a></li>
             <li><Link to="/profile">Profile</Link></li>
-            <li><Link to="/">Login</Link></li>
+            <li><Link to="">Login</Link></li>
             <li><Link to="/signup">Signup</Link></li>
           </ul>
         </nav>
@@ -26,7 +26,7 @@ function App() {
         {/* Routes */}
         <Routes>
           {/* Default route */}
-          <Route path="/login" element={<Login />} />
+          <Route path="" element={<Login />} />
 
           {/* Signup route */}
           <Route path="/signup" element={<Signup />} />
